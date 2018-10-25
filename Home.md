@@ -1,1 +1,1 @@
-Welcome to the awesome-libgdx wiki!
+Welcome to the libgdx-helper-library wiki!
