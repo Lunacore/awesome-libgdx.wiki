@@ -13,9 +13,11 @@ The default sintax for methods are:
 Examples:
 
 ```PhysHelp.createDynamicBoxBody(World world, Vector2 position, Vector2 size)```
+
 Creates a Dynamic box shaped body. Can also be used as:
 
 ```PhysHelp.createStaticBoxBody(World world, Vector2 position, Vector2 size)```
+
 To create a Static body instead, or even only the fixture!
 
 ```PhysHelp.createBoxFixture(Body body, Vector2 relative, Vector2 size)```
@@ -33,3 +35,5 @@ those create methods also can be called by passing the BodyType as an parameter 
 RopeJoints are also easy to make!
 
 ```PhysHelp.ropeJoinBodies(Body bodyA, Body bodyB, float maxLength)```
+
+This joins two bodies already created and set the rope length to ```maxLength```
