@@ -14,7 +14,7 @@ Then you can simply put the object in the Scene like that:
 
 It will be rendered accordingly:
 
-https://i.imgur.com/F5TTR3e.png
+![](https://i.imgur.com/F5TTR3e.png)
 
 You can rotate, and resize if you want to.
 
