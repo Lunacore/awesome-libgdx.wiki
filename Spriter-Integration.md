@@ -56,4 +56,4 @@ You can do this if you want to, for example, interpolate between a Walk animatio
 
 ![](https://i.imgur.com/bt8sn2U.gif)
 
-That's it for Spriter Animations! If you want to learn how can you manage animations with an animation controller go to the  [Animation Controlling](https://github.com/Lunacore/awesome-libgdx/wiki/Animation-Controlling-%5BWIP%5D) page!
+That's it for Spriter Animations! If you want to learn how can you manage animations with an animation controller go to the  [Animation Controlling](https://github.com/Lunacore/awesome-libgdx/wiki/Animation-Controlling) page!
