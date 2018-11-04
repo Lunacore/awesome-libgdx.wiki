@@ -6,6 +6,20 @@ It works based on Tiled to run and design scenes (or States, as they are called 
 
 It is highly recommended that you have minimum knowledge of LibGDX before starting to use this library.
 
+# Recommended tools
+
+awesome-libgdx works better when using some visual tools to make the process more intuitive, faster and prettier. Currently awesome-libgdx has support for all these tools:
+
+- [Tiled](https://www.mapeditor.org) (For scene editing)
+- [Spriter](https://brashmonkey.com) (For dynamic and fluid animations)
+- [Finite State Machine Editor](https://sourceforge.net/projects/fsme/) (For animation controllers)
+
+There are tutorials of handling each of those tools, so check them out!
+
+- [Tiled Integration](https://github.com/Lunacore/awesome-libgdx/wiki/Tiled-Integration)
+- [Spriter Integration](https://github.com/Lunacore/awesome-libgdx/wiki/Spriter-Integration-%5BWIP%5D)
+- [Animation Controlling](https://github.com/Lunacore/awesome-libgdx/wiki/Animation-Controlling-%5BWIP%5D)
+
 # Setting up the project
 
 Simply clone this repository, and import in eclipse as a Gradle project (File > Import > Existing Gradle project).
