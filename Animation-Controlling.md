@@ -55,7 +55,7 @@ Next is the Trigger Enum:
 	}
 ```
 
-The typing of this enum is not the Controller class, but the action GameObject class that is your player, and it implements the ```accept(Personagem gameObject, Animation stateAnimation)``` method, that returns true when it should fire.
+The typing of this enum is not the Controller class, but the actual GameObject class that is your player, and it implements the ```accept(GameObject gameObject, Animation stateAnimation)``` method, that returns true when it should fire.
 
 You can create all your animations in the constructor class. For the example, i am creating 4 animations:
 
