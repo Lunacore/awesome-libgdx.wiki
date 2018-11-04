@@ -26,7 +26,7 @@ To create circles is mainly the same thing:
 
 ```PhysHelp.createDynamicCircleBody(World world, Vector2 position, float radius)```
 
-** All the units are passed in PIXEL units, awesome-libgdx already works on a scale of 45ppm, and it handles scaling by its own (most of the time) **
+**All the units are passed in PIXEL units, awesome-libgdx already works on a scale of 45ppm, and it handles scaling by its own (most of the time)**
 
 those create methods also can be called by passing the BodyType as an parameter instead of a specific function:
 
