@@ -17,8 +17,8 @@ awesome-libgdx works better when using some visual tools to make the process mor
 There are tutorials of handling each of those tools, so check them out!
 
 - [Tiled Integration](https://github.com/Lunacore/awesome-libgdx/wiki/Tiled-Integration)
-- [Spriter Integration](https://github.com/Lunacore/awesome-libgdx/wiki/Spriter-Integration-%5BWIP%5D)
-- [Animation Controlling](https://github.com/Lunacore/awesome-libgdx/wiki/Animation-Controlling-%5BWIP%5D)
+- [Spriter Integration](https://github.com/Lunacore/awesome-libgdx/wiki/Spriter-Integration)
+- [Animation Controlling](https://github.com/Lunacore/awesome-libgdx/wiki/Animation-Controlling)
 
 # Setting up the project
 
