@@ -31,11 +31,17 @@ In the ```type``` property, you can put ```pointLight``` or ```coneLight``` (onl
 And the other properties:
 
 ```class = com.mygdx.game.objects.LightObject``` -> The class that instances the light
+
 ```color``` -> The light color
+
 ```distance``` -> How far will the light go
+
 ```intensity``` -> How strong will the light be
+
 ```angle``` (coneLight only) -> wich angle will the light shine to
+
 ```angleCone``` (coneLight only) -> the cone opening in degrees.
+
 
 ![](https://i.imgur.com/WXCYBNc.png)
 
